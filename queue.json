@@ -711,10 +711,12 @@
       "source": "TheRadar",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFhmY1BBbjR1UHY0QUJ1MXBwaHNpWm1XZmlmRDNsOEdPYUIwUld3MnRxTmRYQlBJcmpvc1hjekdxQ19BN05wZnJXc2RCLXJCSkZEWU90cVRlc3E2Vm9pbHdUdHZYRGhoRlQzZkh4NmlNM2NGSFJiUXhrMDNncTFiQldIS1JHb25KZlk3QXpiLWliOGJDN1I3UHlLRnFvcEQ4eGxZZVNLNTdxT1E3dnhjWnRpdUdTc1VJMlNZ?oc=5",
       "caption": "Afrobeats to the world! 🌍 IKEBE 3000 is topping the UK chart while Davido makes moves in the US. Our sound is taking over globally and nobody can stop the groove. Which country is dropping the best tracks right now? \n\nSource: TheRadar\n\n#PanAfricanism #Afrobeats #AfricanMusic",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-11-28T17:52:32.656292+00:00",
       "post_after": "2026-11-28T18:22:32.656306+00:00",
-      "message_id": 60
+      "message_id": 60,
+      "decided_at": "2026-11-28T23:06:29.694345+00:00",
+      "auto_released": true
     }
   ]
 }
