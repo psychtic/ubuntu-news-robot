@@ -726,10 +726,12 @@
       "source": "Adomonline.com",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmdfU01taEozeDJRdks2MWFUeENHcWNJRnd0YmJkMXh5TlVIckQzR0NlaEVFa2VXUVczdW5uZlRpOHpibURiYVI4RG1LZElCUlZUeTRjSHEzSmY5dlZEeTlKTURSaEFaOVYtOEZUVzRmYlR6OUtJUWVkeEhha0tsRzlSRnZOeXhaOWRXMkd2N1BXWGZYQjBjMk8ySFRkRVRmaHdIZmpzOS0?oc=5",
       "caption": "Qualcomm just wrapped up its Make in Africa finale and dropped a social impact fund winner! 🌍✨ Our tech spaces keep rising and showing the world what Ubuntu innovation looks like. Who else is ready to see African tech take over the global stage? Tag a friend who needs to see this! \nSource: Adomonline.com\n#PanAfricanism #AfricaTech #UbuntuNews",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-11-29T12:47:20.615881+00:00",
       "post_after": "2026-11-29T13:17:20.615893+00:00",
-      "message_id": 61
+      "message_id": 61,
+      "decided_at": "2026-11-29T21:02:21.835747+00:00",
+      "auto_released": true
     }
   ]
 }
