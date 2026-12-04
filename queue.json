@@ -782,10 +782,23 @@
       "source": "Tech Review Africa",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGRQSjRfX0FYWGx1NkxXd3g4dUJTdWRTOUZJcFRHM0hOTkZxQ3BFdjY3bVN6M2VJZ1ZMZ2dFM01NQ1R0a01mZHFJSXNBdnU2N1VhV00yN295M2pQa09RcVRZMHNIZ2V1Z2FpWWVBcDR2bG5odEJkR3ItNDRCS1ZSb243ek53ZzVLVE5sS2dHQjMzNktPVUtXMmIzdFZZelg5VVRvcjFCUVpKMzJaQl9na3pMWk1faG1QRUVTam9PUlk?oc=5",
       "caption": "This week in Africa: The AfCFTA Secretary-General engaged the Cabo Verde cabinet on continental trade integration. Opening borders means less talking at customs and more trading with neighbours! Which story do you think mattered most this week? 🌍\n\nSource: Tech Review Africa\n\n#PanAfricanism #AfCFTA #Trade",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-04T09:51:30.203624+00:00",
       "post_after": "2026-12-04T10:21:30.203637+00:00",
-      "message_id": 65
+      "message_id": 65,
+      "decided_at": "2026-12-04T18:33:25.785424+00:00",
+      "auto_released": true
+    },
+    {
+      "id": "171ebd0c",
+      "title": "Burna Boy’s ‘Bigger: Debuts at No. 1 on Billboard U.S. Afrobeats Songs Chart",
+      "source": "The Gazelle News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSk93QVdpRHg5WHBfbWdtT01UclFseFNwclZjblJOU2tiUlZqak9veHplSTQ5cFEtYnNseEZ0aDNXbzBpVHJhQ18wOU1aUm95MWxTU0NFQmc4RXZBOEVCX3lNazl3aWJKNU1SVEQ4NHg2eWozSUQ4bEJwUVlWd0s4VlJqVHB0SHY0cnpTQkhWaEpkd3BiejB0eWpLakdKMXMxNnhra1FB?oc=5",
+      "caption": "This week in Africa: Burna Boy’s ‘Bigger’ debuted at No. 1 on the Billboard U.S. Afrobeats Songs Chart. Our take: Global charts just keep learning what we already knew! Which story do you think mattered most this week?\n\nSource: The Gazelle News\n#PanAfricanism #Afrobeats #UbuntuNews",
+      "status": "sent",
+      "sent_at": "2026-12-04T18:33:42.418573+00:00",
+      "post_after": "2026-12-04T19:03:42.418583+00:00",
+      "message_id": 67
     }
   ]
 }
