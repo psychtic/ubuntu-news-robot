@@ -783,12 +783,13 @@
       "source": "Tech Review Africa",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGRQSjRfX0FYWGx1NkxXd3g4dUJTdWRTOUZJcFRHM0hOTkZxQ3BFdjY3bVN6M2VJZ1ZMZ2dFM01NQ1R0a01mZHFJSXNBdnU2N1VhV00yN295M2pQa09RcVRZMHNIZ2V1Z2FpWWVBcDR2bG5odEJkR3ItNDRCS1ZSb243ek53ZzVLVE5sS2dHQjMzNktPVUtXMmIzdFZZelg5VVRvcjFCUVpKMzJaQl9na3pMWk1faG1QRUVTam9PUlk?oc=5",
       "caption": "This week in Africa: The AfCFTA Secretary-General engaged the Cabo Verde cabinet on continental trade integration. Opening borders means less talking at customs and more trading with neighbours! Which story do you think mattered most this week? 🌍\n\nSource: Tech Review Africa\n\n#PanAfricanism #AfCFTA #Trade",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-04T09:51:30.203624+00:00",
       "post_after": "2026-12-04T10:21:30.203637+00:00",
       "message_id": 65,
       "decided_at": "2026-12-04T18:33:25.785424+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-05T18:31:15.235350+00:00"
     },
     {
       "id": "171ebd0c",
@@ -809,10 +810,23 @@
       "source": "Daily Monitor",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzN3aDNxd2tub3lrMG9PUEc0ZEIwZHhkQU11bmNJSURFbzh5Tmx2bWlFS1RuQll6UVBQT0wyTXNxR0NuTy1VaFcyR2k0SHVwdEsydURFTzJXTWw1SjBqVlJuTWdrbzhWWXMxaDRULXlNTWtlQkpOZFRHcWx5VW0xdlFUZC1YeUdTeDRQYXgzUmZpYUpmSnB2QXE1NFNja0U?oc=5",
       "caption": "Harambee Stars, are we ready or are we just making noise again? McCarthy leaving has Kenya shaking before Afcon! Can our neighbors survive this tournament, or will they start blaming the referees early? \n\nSource: Daily Monitor\n\n#PanAfricanism #Afcon #Football",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-05T09:33:20.717796+00:00",
       "post_after": "2026-12-05T10:03:20.717814+00:00",
-      "message_id": 68
+      "message_id": 68,
+      "decided_at": "2026-12-05T18:31:14.835208+00:00",
+      "auto_released": true
+    },
+    {
+      "id": "c45d88be",
+      "title": "Club Africain 1-0 Young Africans: penalty, Diarra sent off · SNA",
+      "source": "Sport News Africa",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0F5UTJqdWRsSGhJYkdqSXJyRHFzMXhwZzEwUjJDRzJBTFpNVERiZVVWRzZMMTc2UzMxb2tGajBrOUFFaS1STFY5N1hSLW1JRnljczVJNVNPLXlUaGwweVI0and3dTdVczhva3VIRkRPeVVJOEZtZmt4SDRGVnl6aHM5Z1U4cW5sMXRJUHJpQVpFenpzMTMyZW42Nkd5QQ?oc=5",
+      "caption": "Club Africain took the 1-0 win against Young Africans after a penalty and Diarra getting sent off. ⚽️ So, Tanzanian family, are we blaming the referee or just accepting this breakfast heartbreak? \n\nSource: Sport News Africa\n#PanAfricanism #AfricanFootball #ClubAfricain",
+      "status": "sent",
+      "sent_at": "2026-12-05T18:31:24.490042+00:00",
+      "post_after": "2026-12-05T19:01:24.490054+00:00",
+      "message_id": 70
     }
   ]
 }
