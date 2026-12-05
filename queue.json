@@ -769,12 +769,13 @@
       "source": "Galaxy Television",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDJfVmZhUVZ3MmhKOEZTQTdyQVFuUXBwZ21ZY2YzUWh2X3ZCNzgyZDlpR1lCVWIwdXFUdE1iQkJVZmlWd0VjNFhtby1XWDRkeVU1Y1hLUGx2bl85eGhNRVQwZWhod3M5Zl9Ic3NvajIzWUJRaUhXdC1YMDNNOTYxdGdRVlM0MHdIWmpqRkU4ZkJkUFk?oc=5",
       "caption": "Our hot take: Foreign cash is nice, but when will we build our own mega fish empires instead of waiting for Turkey to drop $350m? Let us stop outsourcing our lunch! Do you agree or disagree, and why?\n\nSource: Galaxy Television\n#PanAfricanism #Nigeria #FishIndustry",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-03T18:57:27.767007+00:00",
       "post_after": "2026-12-03T19:27:27.767023+00:00",
       "message_id": 64,
       "decided_at": "2026-12-04T09:51:21.633451+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-05T01:28:17.673242+00:00"
     },
     {
       "id": "7da39d99",
@@ -795,10 +796,12 @@
       "source": "The Gazelle News",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSk93QVdpRHg5WHBfbWdtT01UclFseFNwclZjblJOU2tiUlZqak9veHplSTQ5cFEtYnNseEZ0aDNXbzBpVHJhQ18wOU1aUm95MWxTU0NFQmc4RXZBOEVCX3lNazl3aWJKNU1SVEQ4NHg2eWozSUQ4bEJwUVlWd0s4VlJqVHB0SHY0cnpTQkhWaEpkd3BiejB0eWpLakdKMXMxNnhra1FB?oc=5",
       "caption": "This week in Africa: Burna Boy’s ‘Bigger’ debuted at No. 1 on the Billboard U.S. Afrobeats Songs Chart. Our take: Global charts just keep learning what we already knew! Which story do you think mattered most this week?\n\nSource: The Gazelle News\n#PanAfricanism #Afrobeats #UbuntuNews",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-04T18:33:42.418573+00:00",
       "post_after": "2026-12-04T19:03:42.418583+00:00",
-      "message_id": 67
+      "message_id": 67,
+      "decided_at": "2026-12-05T01:28:17.255159+00:00",
+      "auto_released": true
     }
   ]
 }
