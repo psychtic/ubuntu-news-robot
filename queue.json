@@ -811,12 +811,13 @@
       "source": "Daily Monitor",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzN3aDNxd2tub3lrMG9PUEc0ZEIwZHhkQU11bmNJSURFbzh5Tmx2bWlFS1RuQll6UVBQT0wyTXNxR0NuTy1VaFcyR2k0SHVwdEsydURFTzJXTWw1SjBqVlJuTWdrbzhWWXMxaDRULXlNTWtlQkpOZFRHcWx5VW0xdlFUZC1YeUdTeDRQYXgzUmZpYUpmSnB2QXE1NFNja0U?oc=5",
       "caption": "Harambee Stars, are we ready or are we just making noise again? McCarthy leaving has Kenya shaking before Afcon! Can our neighbors survive this tournament, or will they start blaming the referees early? \n\nSource: Daily Monitor\n\n#PanAfricanism #Afcon #Football",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-05T09:33:20.717796+00:00",
       "post_after": "2026-12-05T10:03:20.717814+00:00",
       "message_id": 68,
       "decided_at": "2026-12-05T18:31:14.835208+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-06T17:19:28.490330+00:00"
     },
     {
       "id": "c45d88be",
@@ -830,6 +831,17 @@
       "message_id": 70,
       "decided_at": "2026-12-06T00:40:48.027910+00:00",
       "auto_released": true
+    },
+    {
+      "id": "cc5fe2f5",
+      "title": "South Africa Unveils Prototype Digital ID",
+      "source": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVdKX0VOU2FPaVdvV25RZWE4cmNuaUVMdVFvTGhYQVFtMloyOUR1OVhYcDQxTHlNVzdsREdrYmJLOXZGbW40WkU0TXU2ZlItQ1QtTS11X0RyTUdEVWVDeGJhSk9wOV84TXhBMmlfZjF5eEtZLWdYLS1sbnlmS1I3Xw?oc=5",
+      "caption": "Tech progress loading! 🇿🇦 South Africa has unveiled a prototype digital ID. Our take: Embracing modern innovation across Africa makes life easier for everyone. Name another African tech win or tag a friend who loves digital solutions!\n\nSource: Wisevoter\n\n#SouthAfrica #Innovation #PanAfricanism",
+      "status": "sent",
+      "sent_at": "2026-12-06T17:20:54.297299+00:00",
+      "post_after": "2026-12-06T17:50:54.297314+00:00",
+      "message_id": 72
     }
   ]
 }
