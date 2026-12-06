@@ -797,12 +797,13 @@
       "source": "The Gazelle News",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSk93QVdpRHg5WHBfbWdtT01UclFseFNwclZjblJOU2tiUlZqak9veHplSTQ5cFEtYnNseEZ0aDNXbzBpVHJhQ18wOU1aUm95MWxTU0NFQmc4RXZBOEVCX3lNazl3aWJKNU1SVEQ4NHg2eWozSUQ4bEJwUVlWd0s4VlJqVHB0SHY0cnpTQkhWaEpkd3BiejB0eWpLakdKMXMxNnhra1FB?oc=5",
       "caption": "This week in Africa: Burna Boy’s ‘Bigger’ debuted at No. 1 on the Billboard U.S. Afrobeats Songs Chart. Our take: Global charts just keep learning what we already knew! Which story do you think mattered most this week?\n\nSource: The Gazelle News\n#PanAfricanism #Afrobeats #UbuntuNews",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-04T18:33:42.418573+00:00",
       "post_after": "2026-12-04T19:03:42.418583+00:00",
       "message_id": 67,
       "decided_at": "2026-12-05T01:28:17.255159+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-06T00:40:48.605630+00:00"
     },
     {
       "id": "0475e48f",
@@ -823,10 +824,12 @@
       "source": "Sport News Africa",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0F5UTJqdWRsSGhJYkdqSXJyRHFzMXhwZzEwUjJDRzJBTFpNVERiZVVWRzZMMTc2UzMxb2tGajBrOUFFaS1STFY5N1hSLW1JRnljczVJNVNPLXlUaGwweVI0and3dTdVczhva3VIRkRPeVVJOEZtZmt4SDRGVnl6aHM5Z1U4cW5sMXRJUHJpQVpFenpzMTMyZW42Nkd5QQ?oc=5",
       "caption": "Club Africain took the 1-0 win against Young Africans after a penalty and Diarra getting sent off. ⚽️ So, Tanzanian family, are we blaming the referee or just accepting this breakfast heartbreak? \n\nSource: Sport News Africa\n#PanAfricanism #AfricanFootball #ClubAfricain",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-05T18:31:24.490042+00:00",
       "post_after": "2026-12-05T19:01:24.490054+00:00",
-      "message_id": 70
+      "message_id": 70,
+      "decided_at": "2026-12-06T00:40:48.027910+00:00",
+      "auto_released": true
     }
   ]
 }
