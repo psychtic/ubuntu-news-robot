@@ -825,12 +825,13 @@
       "source": "Sport News Africa",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0F5UTJqdWRsSGhJYkdqSXJyRHFzMXhwZzEwUjJDRzJBTFpNVERiZVVWRzZMMTc2UzMxb2tGajBrOUFFaS1STFY5N1hSLW1JRnljczVJNVNPLXlUaGwweVI0and3dTdVczhva3VIRkRPeVVJOEZtZmt4SDRGVnl6aHM5Z1U4cW5sMXRJUHJpQVpFenpzMTMyZW42Nkd5QQ?oc=5",
       "caption": "Club Africain took the 1-0 win against Young Africans after a penalty and Diarra getting sent off. ⚽️ So, Tanzanian family, are we blaming the referee or just accepting this breakfast heartbreak? \n\nSource: Sport News Africa\n#PanAfricanism #AfricanFootball #ClubAfricain",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-05T18:31:24.490042+00:00",
       "post_after": "2026-12-05T19:01:24.490054+00:00",
       "message_id": 70,
       "decided_at": "2026-12-06T00:40:48.027910+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-06T23:29:17.546772+00:00"
     },
     {
       "id": "cc5fe2f5",
@@ -838,10 +839,12 @@
       "source": "Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVdKX0VOU2FPaVdvV25RZWE4cmNuaUVMdVFvTGhYQVFtMloyOUR1OVhYcDQxTHlNVzdsREdrYmJLOXZGbW40WkU0TXU2ZlItQ1QtTS11X0RyTUdEVWVDeGJhSk9wOV84TXhBMmlfZjF5eEtZLWdYLS1sbnlmS1I3Xw?oc=5",
       "caption": "Tech progress loading! 🇿🇦 South Africa has unveiled a prototype digital ID. Our take: Embracing modern innovation across Africa makes life easier for everyone. Name another African tech win or tag a friend who loves digital solutions!\n\nSource: Wisevoter\n\n#SouthAfrica #Innovation #PanAfricanism",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-06T17:20:54.297299+00:00",
       "post_after": "2026-12-06T17:50:54.297314+00:00",
-      "message_id": 72
+      "message_id": 72,
+      "decided_at": "2026-12-06T23:29:17.083858+00:00",
+      "auto_released": true
     }
   ]
 }
