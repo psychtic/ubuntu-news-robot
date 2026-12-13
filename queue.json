@@ -867,12 +867,13 @@
       "source": "KickOff",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejVnVzdjeGlqcVVMaENCUkt6aXVNaUI1NEtBdmVvSF9tSlNqZFZiTGY4SXBjLUdQazk5elZOVXhlVTFLLXJucmg5bW1oU0dsRHlEUmVic2NoTVY0LU0ybXpRZFlQMWJoS2xJX3BVcmtaUFJVY0g5c2pSTWdrYi1pMVFjSHNzTzU5UUY3RFp6V3VBTU9ERVFSYWFPVlFEWFhNa285VlAzVlhVdlJ4NUc3eWhFcFBERHByNkN3Z1ZRY3hCQUdhdVhsNnlUMA?oc=5",
       "caption": "South Africa came, saw, and conquered Tanzania on the pitch! Shalulile led the way to a massive win. Our take: Mzansi football is showing how it's done across borders. Can any other African team match this energy right now? \n\nSource: KickOff\n#PanAfricanism #AfricanFootball #UbuntuNews",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-12T19:17:35.716646+00:00",
       "post_after": "2026-12-12T19:47:35.716656+00:00",
       "message_id": 77,
       "decided_at": "2026-12-13T08:02:11.660919+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-13T23:57:15.069732+00:00"
     },
     {
       "id": "59523d85",
@@ -880,10 +881,12 @@
       "source": "Ghana News Agency",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3BKMXhnTVFPMTJ3amJsMnFtVGVyckplWW1UVU9xWkFCcmhWZkNxNE51WnZucmdQejlqVmZtRTJ4WkFOYm05bFBTZ0NqUlVVUWFvaWZVRzlGVkx0THJZYjNLSFpFRElLbnAtY0VQY2dBU2cwbnFTTURtVENRYmZaNXpjdHhjWFRDdV9JcV9vLVpvSm1jMHFRSkp4bGI4cGZIY0pucnRscDNMd0k?oc=5",
       "caption": "When African media joins forces, the world has no choice but to listen! FAAPA is winning big by advancing Pan-Africanism through stronger media cooperation. Our take: teamwork truly makes the dream work. Who is your favorite African media platform? Tag them below! 🌍\n\nSource: Ghana News Agency\n\n#PanAfricanism #AfricaWins #MediaUnity",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-13T08:02:20.827730+00:00",
       "post_after": "2026-12-13T08:32:20.827745+00:00",
-      "message_id": 78
+      "message_id": 78,
+      "decided_at": "2026-12-13T23:57:14.497641+00:00",
+      "auto_released": true
     }
   ]
 }
