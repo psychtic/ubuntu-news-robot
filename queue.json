@@ -881,12 +881,24 @@
       "source": "Ghana News Agency",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3BKMXhnTVFPMTJ3amJsMnFtVGVyckplWW1UVU9xWkFCcmhWZkNxNE51WnZucmdQejlqVmZtRTJ4WkFOYm05bFBTZ0NqUlVVUWFvaWZVRzlGVkx0THJZYjNLSFpFRElLbnAtY0VQY2dBU2cwbnFTTURtVENRYmZaNXpjdHhjWFRDdV9JcV9vLVpvSm1jMHFRSkp4bGI4cGZIY0pucnRscDNMd0k?oc=5",
       "caption": "When African media joins forces, the world has no choice but to listen! FAAPA is winning big by advancing Pan-Africanism through stronger media cooperation. Our take: teamwork truly makes the dream work. Who is your favorite African media platform? Tag them below! 🌍\n\nSource: Ghana News Agency\n\n#PanAfricanism #AfricaWins #MediaUnity",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-13T08:02:20.827730+00:00",
       "post_after": "2026-12-13T08:32:20.827745+00:00",
       "message_id": 78,
       "decided_at": "2026-12-13T23:57:14.497641+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-14T12:09:08.642904+00:00"
+    },
+    {
+      "id": "9195e577",
+      "title": "Govt seeks public views on UN proposal that could change how imported cars enter Kenya",
+      "source": "People Daily",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU091WndqcVlzMW9QcXUtQ2x6UTBUaVE4TXh3YUZmTXJEaUZ3cTRHTFNUdGU3SkhUYkQ2UzhOVnlzdE9mTkc0VTc4QWlpSHQtNE5VaDFzeXVESVE5Zjl6SFd2ZC04eUxDSFMwOHh0dVp1NEc4ck5HbHVvLTBqcnNGWW5TS3JsUkJwdzdSeDAwM0lGT1VTdTJaV0JqVnZ5bHZCRUUtempCVUFmZFlaZmdaOEdVLTVtaTFQeFBN?oc=5",
+      "caption": "The Kenyan government is seeking public views on a UN proposal that could change how imported cars enter the country. Our take: Inviting citizens to weigh in on trade rules is a step toward self-reliance because policy should serve the people, not just paperwork. 🚗\n\nIs this public participation 👍 helping Africa or 👎 holding Africa back?\n\nSource: People Daily\n#PanAfricanism #Kenya #TradePolicy",
+      "status": "sent",
+      "sent_at": "2026-12-14T12:09:16.353130+00:00",
+      "post_after": "2026-12-14T12:39:16.353144+00:00",
+      "message_id": 80
     }
   ]
 }
