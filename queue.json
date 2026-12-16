@@ -909,12 +909,24 @@
       "source": "ReliefWeb",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWWRBYm9sRzFPbDVFQ051cV8waW1LNU4wWi1XUFFoVllCcU1ONkhSQlRyMjg4ZmpKZHNiUlpHRjRkVkdjM25nOHc2akd6b3hqa2plMndtWWl6NkZjN0Z5WDJUWXZnWVBDTzE3NTdkNHlIMjJnRGh4Yk0xRGhIVnVoZUVqR2FlSTVWbk1vSjRKNmVzTGk4Rk1JY1dkaFZnTzE5WVp2YlU0VkUyVWVieUdPVGE0c2ZWdzJOQ1JzVXM1N3VTTm1aWUtpck5vY3ctdXNDem92SnZJbzNSbDRuNkFyZVprUlE0WVRT?oc=5",
       "caption": "Did you know? Adolescent pregnancy costs Kenya USD 3.9 billion a year in lost income and taxes, equal to 3.42% of GDP! Our take: Protecting our young people is not just charity, it is serious economic sense. \n\nWhat other hidden costs drain our collective wealth?\n\nSource: ReliefWeb\n#PanAfricanism #Ubuntu #YouthEmpowerment",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-15T10:13:01.321093+00:00",
       "post_after": "2026-12-15T10:43:01.321103+00:00",
       "message_id": 81,
       "decided_at": "2026-12-16T04:48:26.421375+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-16T15:43:01.654134+00:00"
+    },
+    {
+      "id": "8c43c264",
+      "title": "African Speech AI Startup Just Beat Meta at Nigerian Languages",
+      "source": "Techeconomy",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUVUT1ZIX28zVFpucnZIS1p6cmNnRkFEejVtdjRMS2dMSXZYT2MxZEhDdko3MlJwUjFVWmVqMlU0MUxpZmtkVHQxSW9IZ0hIS1c1YXA2WTdmNkNhRDNkaGNfSVd0TGsxQWVzVVk1M0lKS3hQTHFzbEVkc3RFV2JBSVZZQ2pJdjFiVE1saXhB?oc=5",
+      "caption": "Take that, Meta! An African Speech AI startup just outperformed the tech giant in understanding Nigerian languages. Our take: We don't need outsiders to build our tools when our own brains are this sharp. When is your country going to launch a local AI that actually understands our slang? 🌍\n\n#PanAfricanism #AfricanTech #Innovation\nSource: Techeconomy",
+      "status": "sent",
+      "sent_at": "2026-12-16T15:44:42.453075+00:00",
+      "post_after": "2026-12-16T16:14:42.453088+00:00",
+      "message_id": 83
     }
   ]
 }
