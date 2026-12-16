@@ -895,12 +895,13 @@
       "source": "People Daily",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU091WndqcVlzMW9QcXUtQ2x6UTBUaVE4TXh3YUZmTXJEaUZ3cTRHTFNUdGU3SkhUYkQ2UzhOVnlzdE9mTkc0VTc4QWlpSHQtNE5VaDFzeXVESVE5Zjl6SFd2ZC04eUxDSFMwOHh0dVp1NEc4ck5HbHVvLTBqcnNGWW5TS3JsUkJwdzdSeDAwM0lGT1VTdTJaV0JqVnZ5bHZCRUUtempCVUFmZFlaZmdaOEdVLTVtaTFQeFBN?oc=5",
       "caption": "The Kenyan government is seeking public views on a UN proposal that could change how imported cars enter the country. Our take: Inviting citizens to weigh in on trade rules is a step toward self-reliance because policy should serve the people, not just paperwork. 🚗\n\nIs this public participation 👍 helping Africa or 👎 holding Africa back?\n\nSource: People Daily\n#PanAfricanism #Kenya #TradePolicy",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-14T12:09:16.353130+00:00",
       "post_after": "2026-12-14T12:39:16.353144+00:00",
       "message_id": 80,
       "decided_at": "2026-12-15T10:12:51.167778+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-16T04:48:26.903026+00:00"
     },
     {
       "id": "fbfe75c4",
@@ -908,10 +909,12 @@
       "source": "ReliefWeb",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWWRBYm9sRzFPbDVFQ051cV8waW1LNU4wWi1XUFFoVllCcU1ONkhSQlRyMjg4ZmpKZHNiUlpHRjRkVkdjM25nOHc2akd6b3hqa2plMndtWWl6NkZjN0Z5WDJUWXZnWVBDTzE3NTdkNHlIMjJnRGh4Yk0xRGhIVnVoZUVqR2FlSTVWbk1vSjRKNmVzTGk4Rk1JY1dkaFZnTzE5WVp2YlU0VkUyVWVieUdPVGE0c2ZWdzJOQ1JzVXM1N3VTTm1aWUtpck5vY3ctdXNDem92SnZJbzNSbDRuNkFyZVprUlE0WVRT?oc=5",
       "caption": "Did you know? Adolescent pregnancy costs Kenya USD 3.9 billion a year in lost income and taxes, equal to 3.42% of GDP! Our take: Protecting our young people is not just charity, it is serious economic sense. \n\nWhat other hidden costs drain our collective wealth?\n\nSource: ReliefWeb\n#PanAfricanism #Ubuntu #YouthEmpowerment",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-15T10:13:01.321093+00:00",
       "post_after": "2026-12-15T10:43:01.321103+00:00",
-      "message_id": 81
+      "message_id": 81,
+      "decided_at": "2026-12-16T04:48:26.421375+00:00",
+      "auto_released": true
     }
   ]
 }
