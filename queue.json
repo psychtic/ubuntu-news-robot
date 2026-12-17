@@ -923,12 +923,13 @@
       "source": "Techeconomy",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUVUT1ZIX28zVFpucnZIS1p6cmNnRkFEejVtdjRMS2dMSXZYT2MxZEhDdko3MlJwUjFVWmVqMlU0MUxpZmtkVHQxSW9IZ0hIS1c1YXA2WTdmNkNhRDNkaGNfSVd0TGsxQWVzVVk1M0lKS3hQTHFzbEVkc3RFV2JBSVZZQ2pJdjFiVE1saXhB?oc=5",
       "caption": "Take that, Meta! An African Speech AI startup just outperformed the tech giant in understanding Nigerian languages. Our take: We don't need outsiders to build our tools when our own brains are this sharp. When is your country going to launch a local AI that actually understands our slang? 🌍\n\n#PanAfricanism #AfricanTech #Innovation\nSource: Techeconomy",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-16T15:44:42.453075+00:00",
       "post_after": "2026-12-16T16:14:42.453088+00:00",
       "message_id": 83,
       "decided_at": "2026-12-16T22:49:48.023558+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-17T15:56:06.704398+00:00"
     },
     {
       "id": "ed050596",
@@ -936,10 +937,12 @@
       "source": "thefact.ng",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcG02blRIS3NEc1lCVC1Ga3JBZHhWQ2toS3ZXekc3THpraWF2Q3k3T1JXU3JVN3JDa3RIUThPOW1FeTMzclQwNHQ1dHZ3bkFSRlBKOHpTc1RrdGtDWWNqV3VPb0thZkpVOG9OYTZ3U2JFd29sdGxFQzkyd3JRa2x3TVNHY2dOV2taZTkyRA?oc=5",
       "caption": "Our hot take: UI taking the top spot in the FG 2026 rankings means the race for academic excellence is heating up. 🎓\n\nDo you agree or disagree with these rankings, and why?\n\nSource: thefact.ng\n#PanAfricanism #Education #Nigeria",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-17T09:04:26.236397+00:00",
       "post_after": "2026-12-17T09:34:26.236407+00:00",
-      "message_id": 84
+      "message_id": 84,
+      "decided_at": "2026-12-17T15:56:05.753224+00:00",
+      "auto_released": true
     }
   ]
 }
