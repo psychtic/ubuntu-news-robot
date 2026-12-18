@@ -951,12 +951,13 @@
       "source": "Head Topics",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmp1Qlk2ZExibHVxS1NoZ2k2ZFRGYzNoLVRHNlZjbFlnYTNmeVZfRGlmQkx4VzMwQXR2XzJGVGpQQzdNbENjSVh3YmhrQzZ4RGlPMmx4NjRjX3lHXzE5bHZhT3prT2MyWDFzMGdwek40ckJxVDVXVkplUHZpdkluaFhuUlpadVlWVFV2eU5QMlItOHB5dWdoX3Zpa1Q?oc=5",
       "caption": "Our hot take: The court has spoken, but the football pitch rivalry never sleeps! CAS rejected Morocco’s appeal and officially upheld Senegal’s AFCON win. Are you celebrating the Lions of Teranga or demanding a rematch? Tell us below! \n\n#PanAfricanism #AFCON #Senegal\nSource: Head Topics",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-17T20:11:12.998778+00:00",
       "post_after": "2026-12-17T20:41:12.998791+00:00",
       "message_id": 86,
       "decided_at": "2026-12-17T23:43:31.118301+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-18T20:22:23.329289+00:00"
     },
     {
       "id": "1d75dfd2",
@@ -970,6 +971,17 @@
       "message_id": 87,
       "decided_at": "2026-12-18T15:59:41.764576+00:00",
       "auto_released": true
+    },
+    {
+      "id": "02b300c3",
+      "title": "Idris Elba, Okudzeto Ablakwa discuss opportunities for talented young Africans",
+      "source": "GhanaWeb",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY1V0NVRFaWRuSjg4UzZlZUttRDA5YnQzV29tMzh5aDhRLXMxbndFNGdBZVVTU2R4dy1EeUh6TWpud0dWQnFnQjQxQUJxZWo1eVg1WjR4Nktzc0ZxLTExMlNzd0pyY1k1cFZiTkxBQXhUSWVDRDNkSTVjTXMtXzJWNmgzQTUySjAzSkRaajJPSUtkT3BNTEFRcF9yVjZyOXlQR2Z1c0tiV1habHlueGRXckN6MVNUSW95eXp3YXEzaXI4WExiWUNZLVplNWU1Vjg4Zmh4MQ?oc=5",
+      "caption": "This week in Africa: Idris Elba and Okudzeto Ablakwa met to discuss opportunities for talented young Africans. 🌍 Our take: The world is finally waking up to the power of African creativity! Which story mattered most to you this week?\n\nSource: GhanaWeb\n#AfricanYouth #PanAfricanism #Ubuntu",
+      "status": "sent",
+      "sent_at": "2026-12-18T20:23:52.727430+00:00",
+      "post_after": "2026-12-18T20:53:52.727446+00:00",
+      "message_id": 89
     }
   ]
 }
