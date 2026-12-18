@@ -978,10 +978,12 @@
       "source": "GhanaWeb",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY1V0NVRFaWRuSjg4UzZlZUttRDA5YnQzV29tMzh5aDhRLXMxbndFNGdBZVVTU2R4dy1EeUh6TWpud0dWQnFnQjQxQUJxZWo1eVg1WjR4Nktzc0ZxLTExMlNzd0pyY1k1cFZiTkxBQXhUSWVDRDNkSTVjTXMtXzJWNmgzQTUySjAzSkRaajJPSUtkT3BNTEFRcF9yVjZyOXlQR2Z1c0tiV1habHlueGRXckN6MVNUSW95eXp3YXEzaXI4WExiWUNZLVplNWU1Vjg4Zmh4MQ?oc=5",
       "caption": "This week in Africa: Idris Elba and Okudzeto Ablakwa met to discuss opportunities for talented young Africans. 🌍 Our take: The world is finally waking up to the power of African creativity! Which story mattered most to you this week?\n\nSource: GhanaWeb\n#AfricanYouth #PanAfricanism #Ubuntu",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-18T20:23:52.727430+00:00",
       "post_after": "2026-12-18T20:53:52.727446+00:00",
-      "message_id": 89
+      "message_id": 89,
+      "decided_at": "2026-12-18T23:46:57.205791+00:00",
+      "auto_released": true
     }
   ]
 }
