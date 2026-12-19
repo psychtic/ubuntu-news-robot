@@ -965,12 +965,13 @@
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOOElabjBEQjJCblVOUzRZNUdGaTV5VnZpYnpseUg1LUhRRFk0SDR4YmNuQkJYdFdCZjhVRU1XWlM3MkpsZ18wNEZlTlJ2WnF5eGVWYTJFNFNKSmNibzhCYjNodnhCb255YWtydWhlSjJxNkpsaVVPX1ZnQVN1MDlEMFRTLU1GNkF6a21BSGhZVC1jdHE5ZDJxeEVHNnVHUm44X2ZtWnhUSXlaQ2VZYVFHZGVDeDdXYWJleDJZY3B3ZWhFbDgzOHFrVnVwQzRjR3lZR1dsX0tReUQ1QmhBVTlBcWhRS3dyZ0RPWFNtZ0hZdThkQUM0aUFMUW15U3NFWUY5NEx6aEVCaTI3TlRnczA3TE5BUXJlT0V5SUNIeDkyWmJ1UFlCNzhEM1NEdS1ZX2xZQS1SMlREMEdocl93RmFpNVNIM2t2S21KbkZDOHp4aklBb0EyVG9STDN4MXhmbndycnhOUmN5cGVScFVKbkpuWXA3ZDBteTEwemhldUs2YWpoX2o0R0t6TU5BZVgxT0RzUk0yUi1WdjRoSnpDODlzM3BIUWM2UGVrNjJsR2p3ZVdqTlZyTHhVMVpPLUpqMFB6bTdHOXF5MENVVlRlMVdvNVJCUjhCZ3lLSnNhVDBvTnlneWNPbHJRc0E3VGlhNlN1V21saFozNTB2OVFVUjFnTU5DX1dkOVhkdzltcWpTOGtlZ0ZXWl9xR2tTZnFUY3A2c3lKNXFwU3NCa0RNMUllUW5yTkVNUElzR0VsVjJCdWJxRFVKcmc1WHhvaEdEU0lVeTg0VnA2Z0ZtMUQyUmtkRldaRm12c0trN0JQNzE5eGMxRFJzcFpnSzN3?oc=5",
       "caption": "This week in Africa: Kenya's Olkaria I Geothermal Power Plant is pushing for reliable energy to drive industrialisation and attract global investment. Even the earth's heat is stepping up to work harder than some politicians! Which story do you think mattered most this week?\nSource: Facebook\n#PanAfricanism #AfricaEnergy #UbuntuNews",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-18T09:54:35.163114+00:00",
       "post_after": "2026-12-18T10:24:35.163126+00:00",
       "message_id": 87,
       "decided_at": "2026-12-18T15:59:41.764576+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-19T15:06:48.805200+00:00"
     },
     {
       "id": "02b300c3",
@@ -991,10 +992,12 @@
       "source": "Afrocritik",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1lXeU9NMktnWHRCT2lvVUhHM2tmZUxkZF9pRjg4djZaNndkdGM1amtLSGRvVWUtblhvRV9STFB0Qy1pckdhSEItZnBoeDVQWkM4c2lIcGJzRlRmLWh6MjVQTnJfOVE0S3BYbC1EdXRwRVlmWEx5OHc5WTF0c0Zta184NkRNUDJDdUxJMFI0Mnc1bVNfeXVCbWI2QTlqVlVtU0d5Z05ia3lpSXZz?oc=5",
       "caption": "African stories told by African voices! 📚 Abebi AfroNonfiction Foundation has launched “Intricacies”, its first Pan-African anthology. Our take: Celebrating our own literature strengthens our collective identity. Which African country produces the greatest writers and storytellers today? Defend your nation in the comments!\n\nSource: Afrocritik\n#PanAfricanism #AfricanLiterature #Ubuntu",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-19T09:30:28.153677+00:00",
       "post_after": "2026-12-19T10:00:28.153690+00:00",
-      "message_id": 90
+      "message_id": 90,
+      "decided_at": "2026-12-19T15:06:48.265543+00:00",
+      "auto_released": true
     }
   ]
 }
