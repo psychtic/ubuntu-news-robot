@@ -1007,12 +1007,13 @@
       "source": "Punch Newspapers",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnBZV0FVYi02blBSWEZBRDZxb3RBcE9YeDlGV29HVmY1WHFhY0cyNXMzSWlaMXEwLXR1VHp3dDIyLVU3SEZ3dkZraUI3YWtTRzVYQklsaXk5QWl2eDFDQlpUNlIzVXNWWU5HRzEza1k1V05EVnZMWVZNUXdJakNfRkRsV3o?oc=5",
       "caption": "Mexico is now promoting zobo as 'Agua de Nigeria'! 🇳🇬🍹\n\nOur take: Even across the Atlantic, the global takeover of our flavours cannot be stopped. They can rename it, but we all know the original source.\n\nWhich country has the best drinks to offer the world? \n\nSource: Punch Newspapers\n\n#PanAfricanism #UbuntuNews #Nigeria",
-      "status": "approved",
+      "status": "expired",
       "sent_at": "2026-12-19T19:12:27.697388+00:00",
       "post_after": "2026-12-19T19:42:27.697399+00:00",
       "message_id": 92,
       "decided_at": "2026-12-19T22:25:18.300958+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "expired_at": "2026-12-20T20:54:43.664339+00:00"
     },
     {
       "id": "07eb995d",
