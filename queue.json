@@ -1035,10 +1035,12 @@
       "source": "Facebook",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2pJQVJLbVZtUVlTdmNwdHc5RHd6LXV0T1U3dVZ2UUlnaHQ3eXppRTZfMkxZU3BHNm1hRzBVOVRwMXJMaVB3cTdfS01Md0ZSb1lpbUdlWVFMZzlkd2FIbnBENm5IWmtOZzRxNTRTWWZlQ1FLU2lJMUREakpieTFHNjNKbHNuWmh4LXZjUXlIYTFzWUp2T3A5UU5xY1F1Y2ctenE4ZTY2U2lzUzZES2ZOT2lOZWV5WDQzQUh3WUJfS3g3TDVScnFkNmJ2YkhYOWtsR1dpZTBycVhjZVNVaWhj?oc=5",
       "caption": "Did you know Sh722.52 million is being disbursed for 133,800 households under the Hunger Safety Net Programme? Moving cash transfers to the e-Citizen platform means vulnerable households in eight arid and semi-arid counties get their money straight through mobile money. 📱💸\n\nHow is mobile money changing lives in your area?\n\nSource: Facebook\n#PanAfricanism #Kenya #UbuntuNews",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-22T10:34:36.560222+00:00",
       "post_after": "2026-12-22T11:04:36.560231+00:00",
-      "message_id": 97
+      "message_id": 97,
+      "decided_at": "2026-12-22T17:46:51.101532+00:00",
+      "auto_released": true
     }
   ]
 }
