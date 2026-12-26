@@ -1109,10 +1109,12 @@
       "source": "Vanguard News",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjA4bzlBdEoxTnQ3RWJnTkVWaU45d0ZqckJLbUlpamYtVzFjYkEyV2o1eWl0cmV5V0dnLTJ0YnR5LVRXVTRtbkdLWmNSVkZ6NUw5QUZRclpBUC1KZVpoYTlIN01qaFRjTHZnOGxvdGxnVVhqbkV3S2pkTDdjVHRzelZaQlVMUi0tZGFHa1R4aHVlWGQ3TWh5ZnVJTmlZbnNFWEI00gGoAUFVX3lxTE9PcmV1bUl1c0lyNWNEYjhoUlZpWElLRzFwN0laUjFiRDFGSHhPY29iY1gtN3FnNFc0dkRTNjJFQzNBOEJ3RUZMWVVSZllFbTNmU25rZzhIRjhkSEVFUGYwb19Va1k5Z0pXWkZ1WDc3UEViQm1zOWxrSzVyRzdTeUxXNS1PMFFicVpRRFo0V1ZMMXg5ZDdmVmRKVTU5TXNmYlhTR1p6RFdVLQ?oc=5",
       "caption": "Lagos is showing everyone how it is done! Johnnie Walker AfroExchange is putting the spotlight right on Lagos and its unstoppable creative scene. 🎵 Our take: nobody brings the rhythm quite like Naija! Can any other city match this energy? \n\nSource: Vanguard News\n#PanAfricanism #Nigeria #Music",
-      "status": "sent",
+      "status": "approved",
       "sent_at": "2026-12-26T19:12:46.740295+00:00",
       "post_after": "2026-12-26T19:42:46.740308+00:00",
-      "message_id": 104
+      "message_id": 104,
+      "decided_at": "2026-12-26T22:54:24.508888+00:00",
+      "auto_released": true
     }
   ]
 }
