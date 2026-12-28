@@ -34,8 +34,8 @@
     "max_draft_age_hours": 24,
     "approval_mode": "veto",
     "veto_hours": 0.5,
-    "hours_between_batches": 8,
-    "max_posts_per_day": 3,
+    "hours_between_batches": 12,
+    "max_posts_per_day": 2,
     "quiet_hours_start": 22,
     "quiet_hours_end": 7,
     "timezone_offset_hours": 1
