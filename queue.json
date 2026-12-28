@@ -1154,10 +1154,36 @@
       "source": "StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdF9SUU1ITzhSc0lyVnJUUTVZR195c1RWc2dUQUMxOUtQeHRFbHpLYkYtM3pDb0stU1VFVlZBaXBvOThSNVB5WUhQcFBEZE1IN3VIMHhWNVg2Sm15WjV0UTVyaF9QNUw3N2FBcS14MUFabEZTMG5Oa2FjTGZyTHM4NnZLeFZDTUEwRURpb3ZjRXJ3LUNOeTNqa3ZWY0ZCUjFMV19IajljY1F3UXY5TGxCMWJweXFIUGI2dldrS2s3bE9ld3JiZDN1SzlwLVR2RmVjX0w2UTlZUWJiYi1sSXNtLXVsYXVEaHk5YUVJcFZoZ3QyRThOaWNXYklSOWFzSnNPR3lFN3pB?oc=5",
       "caption": "Tech greatness is crossing borders! Algerian startup Zamili smashed 2.2 million automations and is sharing its messaging API with builders across Africa. Our take: This is pure genius that builds self-reliance and connects our digital creators. 👍 helping Africa or 👎 holding Africa back? \nSource: StreetInsider\n#PanAfricanism #AfricanTech #StartupLife",
-      "status": "sent",
+      "status": "posted",
       "sent_at": "2026-12-28T07:07:19.194056+00:00",
       "post_after": "2026-12-28T07:37:19.194066+00:00",
-      "message_id": 107
+      "message_id": 107,
+      "decided_at": "2026-12-28T16:27:35.264993+00:00",
+      "auto_released": true,
+      "posted_at": "2026-12-28T16:27:45.100567+00:00",
+      "fb_post_id": "520041767864473_122196185198743689"
+    },
+    {
+      "id": "v6a3d5273",
+      "type": "reel",
+      "title": "kush.mp4",
+      "video": "reels/kush.mp4",
+      "caption": "A Roman emperor's head was buried under a doorstep in Africa. This is the story of Kush. Did you learn this in school? 👇\n\nSources: British Museum, Strabo, AramcoWorld, National Geographic.\n\n#Kush #AfricanHistory #UbuntuNews",
+      "link": "",
+      "status": "sent",
+      "sent_at": "2026-12-28T16:27:39.375595+00:00",
+      "message_id": 108
+    },
+    {
+      "id": "f8fa9c9f",
+      "title": "Egypt, Syria seek to expand trade and industrial cooperation at Damascus business forum - Economy - Business",
+      "source": "Ahram Online",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUgtb3JGdUxNUjJXdmk5aC05cmg2cXpZaUVWUU9zT01lQWR1ZE1vRHU3VkwzdURoX0w5dU5TSl9odnp4bGpBai1HcldIODRXZld1R3gzcUlOcVVyV0UtNkI4V0RnckJ0VW9lRTBjVnpuRkozYmlGNU9GRlJqQXRkS1dvem9tV3I1RXQ4QXljcXhRX1VkLXNpSkNENFZsUTEydHcza2pEekdsemhENHJnRlNlVnRGdlREVExsYUxPNlFYbGs?oc=5",
+      "caption": "Egypt and Syria are teaming up to boost trade and industrial cooperation. More brothers working together to build our own markets is exactly what we love to see. \n\nOur take: This helps Africa move forward by strengthening regional trade ties instead of looking elsewhere. \n\n👍 helping Africa or 👎 holding Africa back?\n\nSource: Ahram Online\n#PanAfricanism #Trade #AfricaRising",
+      "status": "sent",
+      "sent_at": "2026-12-28T16:27:58.018436+00:00",
+      "post_after": "2026-12-28T16:57:58.018446+00:00",
+      "message_id": 109
     }
   ]
 }
