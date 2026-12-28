@@ -249,10 +249,16 @@ def do_collect():
         save_queue(queue)  # save the decision first, so a later hiccup cannot lose it
         answer_tap(token, tap["id"], label)
         try:  # remove the buttons and mark the message
-            api(token, "editMessageText", {
-                "chat_id": chat_id, "message_id": item["message_id"],
-                "text": message_text(item, label),
-            })
+            if item.get("type") == "reel":
+                api(token, "editMessageCaption", {
+                    "chat_id": chat_id, "message_id": item["message_id"],
+                    "caption": (item["caption"][:900] + "\n\n" + label),
+                })
+            else:
+                api(token, "editMessageText", {
+                    "chat_id": chat_id, "message_id": item["message_id"],
+                    "text": message_text(item, label),
+                })
         except RuntimeError:
             pass
         print("%s: %s" % (item["status"].upper(), item["title"]))

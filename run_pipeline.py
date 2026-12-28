@@ -112,6 +112,14 @@ def main():
     if not ok:
         problems.append("reading Telegram taps failed: " + why)
 
+    ok, why = run_step("Send new reels to Telegram", ["reels.py", "send"])
+    if not ok:
+        problems.append("sending a reel to Telegram failed: " + why)
+
+    ok, why = run_step("Post an approved reel", ["reels.py", "post"])
+    if not ok:
+        problems.append("posting a reel failed: " + why)
+
     ok, why = run_step("Post what is ready to Facebook", ["post_to_facebook.py", "post"])
     if not ok:
         problems.append("posting to Facebook failed: " + why)

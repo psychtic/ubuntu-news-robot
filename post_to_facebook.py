@@ -331,7 +331,7 @@ def expire_old_drafts(queue):
     now = datetime.now(timezone.utc)
     changed = False
     for item in queue["items"]:
-        if item["status"] != "approved" or not item.get("sent_at"):
+        if item.get("type") == "reel" or item["status"] != "approved" or not item.get("sent_at"):
             continue
         age = now - datetime.fromisoformat(item["sent_at"])
         if age > max_age:
@@ -377,7 +377,7 @@ def do_post():
     page_id, token = load_config()
     queue = load_queue()
     expire_old_drafts(queue)  # first, throw away anything too old
-    waiting = [item for item in queue["items"] if item["status"] == "approved"]
+    waiting = [item for item in queue["items"] if item["status"] == "approved" and item.get("type") != "reel"]
     if not waiting:
         print("Nothing approved is waiting to be posted.")
         return
