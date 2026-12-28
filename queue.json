@@ -1139,12 +1139,25 @@
       "source": "Ahram Online",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWR2MUx0LVo4WVJpa182VHlRa2pHV3p4SUlaVlJqNlRSVTJJRWk1b1BIdld2bE14a0dxbkQwcVFIamNjYXEtbHV1eUU1M3ByMEhkUnJQUnlGVk84VTRCTldRQzBUQTdaZFFaTDhWYW1NaFlLd21uSGFvaXMwRkFYSXRxZWx1RzZ4U0tpTDk1YzBSMFdOZFE4OExvNWJQY1hlQ1EtZFhCLWVwU0RranB5SGRra1JDd0dPaTZORldyNFZTUQ?oc=5",
       "caption": "Cairo wants a fair share of the future! The Egypt foreign minister is demanding fair access to AI for developing countries. Our take: Artificial intelligence shouldn't be an exclusive club. Can Africa lead the next tech revolution? Tag a tech genius who needs to see this!\nSource: Ahram Online\n#PanAfricanism #AfricaWins #Tech",
-      "status": "approved",
+      "status": "posted",
       "sent_at": "2026-12-27T20:51:02.636540+00:00",
       "post_after": "2026-12-27T21:21:02.636552+00:00",
       "message_id": 106,
       "decided_at": "2026-12-28T00:25:10.502085+00:00",
-      "auto_released": true
+      "auto_released": true,
+      "posted_at": "2026-12-28T07:07:08.677106+00:00",
+      "fb_post_id": "520041767864473_122196148226743689"
+    },
+    {
+      "id": "714663ac",
+      "title": "Algerian Startup Zamili Passes 2.2 Million Automations, Offers Ready-to-Use Messaging API to African Builders",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdF9SUU1ITzhSc0lyVnJUUTVZR195c1RWc2dUQUMxOUtQeHRFbHpLYkYtM3pDb0stU1VFVlZBaXBvOThSNVB5WUhQcFBEZE1IN3VIMHhWNVg2Sm15WjV0UTVyaF9QNUw3N2FBcS14MUFabEZTMG5Oa2FjTGZyTHM4NnZLeFZDTUEwRURpb3ZjRXJ3LUNOeTNqa3ZWY0ZCUjFMV19IajljY1F3UXY5TGxCMWJweXFIUGI2dldrS2s3bE9ld3JiZDN1SzlwLVR2RmVjX0w2UTlZUWJiYi1sSXNtLXVsYXVEaHk5YUVJcFZoZ3QyRThOaWNXYklSOWFzSnNPR3lFN3pB?oc=5",
+      "caption": "Tech greatness is crossing borders! Algerian startup Zamili smashed 2.2 million automations and is sharing its messaging API with builders across Africa. Our take: This is pure genius that builds self-reliance and connects our digital creators. 👍 helping Africa or 👎 holding Africa back? \nSource: StreetInsider\n#PanAfricanism #AfricanTech #StartupLife",
+      "status": "sent",
+      "sent_at": "2026-12-28T07:07:19.194056+00:00",
+      "post_after": "2026-12-28T07:37:19.194066+00:00",
+      "message_id": 107
     }
   ]
 }
