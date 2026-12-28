@@ -123,6 +123,18 @@ def load_schedule():
     }
 
 
+def in_quiet_hours(now):
+    try:
+        schedule = json.loads((BASE / "voice.json").read_text(encoding="utf-8-sig")).get("schedule") or {}
+    except Exception:
+        return False
+    hour = (now + timedelta(hours=float(schedule.get("timezone_offset_hours", 0)))).hour
+    start, end = int(schedule.get("quiet_hours_start", 22)), int(schedule.get("quiet_hours_end", 7))
+    if start > end:
+        return hour >= start or hour < end
+    return start <= hour < end
+
+
 def message_text(item, footer=""):
     text = "%s\n\nStory: %s" % (item["caption"], item["link"])
     return text + ("\n\n" + footer if footer else "")
@@ -270,15 +282,23 @@ def do_collect():
                 continue
             if datetime.fromisoformat(item["post_after"]) > now:
                 continue
+            if item.get("type") == "reel" and in_quiet_hours(now):
+                continue  # still rejectable; released after quiet hours
             item["status"] = "approved"
             item["decided_at"] = now.isoformat()
             item["auto_released"] = True
             save_queue(queue)
             try:
-                api(token, "editMessageText", {
-                    "chat_id": chat_id, "message_id": item["message_id"],
-                    "text": message_text(item, "⏰ Time is up. Posting automatically."),
-                })
+                if item.get("type") == "reel":
+                    api(token, "editMessageCaption", {
+                        "chat_id": chat_id, "message_id": item["message_id"],
+                        "caption": item["caption"][:900] + "\n\n⏰ Time is up. Posting automatically.",
+                    })
+                else:
+                    api(token, "editMessageText", {
+                        "chat_id": chat_id, "message_id": item["message_id"],
+                        "text": message_text(item, "⏰ Time is up. Posting automatically."),
+                    })
             except RuntimeError:
                 pass
             print("AUTO-APPROVED (nobody rejected it): %s" % item["title"])

@@ -4,7 +4,9 @@
   python reels.py post   post the ONE reel you approved
 
 To add a reel: put name.mp4 and name.txt (the caption) in the reels/ folder.
-A reel is NEVER posted unless you tap Approve. There is no automatic timer.
+Veto window (same setting as the news posts, "veto_hours" in voice.json):
+a reel posts by itself when the time is up unless you tap Reject.
+The timer never releases a reel during quiet hours.
 """
 
 import hashlib
@@ -13,7 +15,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import post_to_facebook as pf
 import telegram_approval as ta
@@ -52,6 +54,8 @@ def do_send():
     token, chat_id = ta.load_config()
     queue = ta.load_queue()
     known = {item["id"] for item in queue["items"]}
+    schedule = ta.load_schedule()
+    veto = schedule["mode"] == "veto"
     for video in sorted(REELS.glob("*.mp4")):
         rid = "v" + hashlib.sha1(video.name.encode("utf-8")).hexdigest()[:8]
         if rid in known:
@@ -61,13 +65,22 @@ def do_send():
             print("Skipped %s: it has no caption file." % video.name)
             continue
         caption = text.read_text(encoding="utf-8").strip()
-        result = send_video(token, chat_id, video,
-                            caption + "\n\nNEW REEL. It posts only if you tap Approve.",
-                            [{"text": "✅ Approve", "callback_data": "a:" + rid},
-                             {"text": "❌ Reject", "callback_data": "r:" + rid}])
+        if veto:
+            footer = ("NEW REEL. It posts by itself after %d minutes unless you tap Reject "
+                      "(the timer waits during quiet hours)." % round(schedule["veto_hours"] * 60))
+            buttons = [{"text": "❌ Reject", "callback_data": "r:" + rid},
+                       {"text": "⚡ Post now", "callback_data": "a:" + rid}]
+        else:
+            footer = "NEW REEL. It posts only if you tap Approve."
+            buttons = [{"text": "✅ Approve", "callback_data": "a:" + rid},
+                       {"text": "❌ Reject", "callback_data": "r:" + rid}]
+        result = send_video(token, chat_id, video, caption[:850] + "\n\n" + footer, buttons)
         queue["items"].append({"id": rid, "type": "reel", "title": video.name, "video": "reels/" + video.name,
                                "caption": caption, "link": "", "status": "sent", "sent_at": now(),
                                "message_id": result["message_id"]})
+        if veto:
+            due = datetime.now(timezone.utc) + timedelta(hours=schedule["veto_hours"])
+            queue["items"][-1]["post_after"] = due.isoformat()
         ta.save_queue(queue)
         print("Sent reel to Telegram: %s" % video.name)
 
