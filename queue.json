@@ -1196,10 +1196,25 @@
       "video": "reels/zimbabwe.mp4",
       "caption": "A stone city built without cement, and for years people refused to believe Africans built it. This is Great Zimbabwe. 🇿🇼 Did you learn this in school? 👇\n\nSources: National Geographic, The Met, PBS NOVA, World History Encyclopedia.\n\n#GreatZimbabwe #AfricanHistory #UbuntuNews",
       "link": "",
-      "status": "sent",
+      "status": "posted_reel",
       "sent_at": "2026-12-28T23:41:14.886024+00:00",
       "message_id": 110,
-      "post_after": "2026-12-29T00:11:14.886077+00:00"
+      "post_after": "2026-12-29T00:11:14.886077+00:00",
+      "decided_at": "2026-12-29T08:56:24.777973+00:00",
+      "auto_released": true,
+      "posted_at": "2026-12-29T08:56:33.969560+00:00",
+      "fb_video_id": "1067984719653569"
+    },
+    {
+      "id": "bdf09600",
+      "title": "Kenya digital economy expands in Q1 FY 2026–2027 as users ditch old networks",
+      "source": "HapaKenya -",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUzlueWJhNGxqc2RVTXhsazBCWWc4YjFvT1VWTHJ5SVVEZkptVHg5dHhkTFRYZWU0QUVMek8yeTZiQ003elY0cEgxUF93eXh4NDBiWlJnWHBMMDZpSGVxX3VjeHQ3VlZfM0tNQVBkWUJMTkxVRmk4ZWw5N3BOcHVjYlRUcHVtTnZ0d01tSm93ODR0M05KOElUYjhzTzVLVDJtRnpNMkVoZlQyS3gwVEd3?oc=5",
+      "caption": "Did you know Kenya's digital economy expanded in Q1 FY 2026–2027 as users ditched old networks? 🇰🇪 Talk about leveling up and leaving the past behind! \n\nOur take: Africa's digital streets are moving fast.\n\nWhich old network did you finally leave behind? \n\nSource: HapaKenya\n\n#PanAfricanism #DigitalAfrica #Kenya",
+      "status": "sent",
+      "sent_at": "2026-12-29T08:56:46.925082+00:00",
+      "post_after": "2026-12-29T09:26:46.925095+00:00",
+      "message_id": 112
     }
   ]
 }
